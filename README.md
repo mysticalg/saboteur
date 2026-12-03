@@ -62,3 +62,5 @@ Then open `http://localhost:8000/saboteur.html`.
 Issues and pull requests are welcome. Keep changes lightweight and performance-focused so gameplay remains smooth and responsive.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
