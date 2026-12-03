@@ -60,3 +60,5 @@ Then open `http://localhost:8000/saboteur.html`.
 ## Contributing
 
 Issues and pull requests are welcome. Keep changes lightweight and performance-focused so gameplay remains smooth and responsive.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
